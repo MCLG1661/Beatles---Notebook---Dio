@@ -13,6 +13,10 @@
 ![DIO](https://img.shields.io/badge/DIO-Project-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
+## English overview
+
+A research and knowledge-curation project using Google NotebookLM to organize material about the Beatles. It explores how generative AI can help synthesize information and structure a domain-specific knowledge base.
+
 ---
 
 ## 📌 Sobre o Projeto
