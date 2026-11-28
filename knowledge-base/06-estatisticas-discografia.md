@@ -1,5 +1,14 @@
-Números totais:
-Álbuns de estúdio: 13 (UK), 17 (US originais)
+## Critério de contagem
+
+A lista oficial de álbuns apresenta 13 títulos de *Please Please Me* (1963) a *Let It Be* (1970), incluindo o LP *Magical Mystery Tour*. Esse é o recorte adotado nesta base. [Catálogo oficial dos Beatles](https://www.thebeatles.com/albums)
+
+A coletânea *The U.S. Albums*, lançada em 2014, reúne 13 títulos das edições norte-americanas, de *Meet The Beatles!* a *Hey Jude*. A seleção inclui o documentário em áudio *The Beatles’ Story*. A contagem se refere aos títulos dessa coletânea. [Anúncio oficial de The U.S. Albums](https://www.thebeatles.com/celebrate-50-years-globe-sweeping-beatlemania-13-albums-mastered-itunes)
+
+Veja também [Fatos Essenciais](02-fatos-essenciais.md).
+
+## Números das notas originais
+
+As contagens, estimativas, posições em paradas e certificações abaixo foram mantidas como notas de pesquisa e ainda precisam de conferência individual. Podem variar conforme o território, o período e os formatos incluídos.
 
 Singles: 22 singles oficiais no UK 
 
@@ -17,7 +26,7 @@ Sgt. Pepper's: 32 milhões
 Abbey Road: 31 milhões (álbum mais vendido)
 The White Album: 24 milhões
 1 (compilação): 31 milhões
-Álbuns #1 consecutivos nos EUA :
+Álbuns listados nas notas originais como nº 1 nos EUA:
 Meet the Beatles! (11 semanas)
 The Beatles' Second Album (5 semanas)
 A Hard Day's Night (14 semanas)
@@ -30,7 +39,6 @@ Sgt. Pepper's (15 semanas)
 The Beatles (9 semanas)
 Abbey Road (11 semanas)
 Let It Be (4 semanas)
-Total: 132 semanas no #1 entre 1964-1970
 
 ÁLBUNS MAIS PREMIADOS
 
