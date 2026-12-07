@@ -4,14 +4,14 @@
 
 ![Beatles](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdQWM3j-cskGJI6GUTpRua5QZQJb6US1R2oQ&s)
 
-![NotebookLM](https://img.shields.io/badge/Google-NotebookLM-4285F4?logo=google&logoColor=white)
-![Generative AI](https://img.shields.io/badge/AI-Generative%20AI-8A2BE2)
-![Knowledge Base](https://img.shields.io/badge/Knowledge-Base-2E8B57)
-![Knowledge Management](https://img.shields.io/badge/Knowledge-Management-7952B3)
-![Markdown](https://img.shields.io/badge/Markdown-Documentation-000000?logo=markdown&logoColor=white)
-![Research](https://img.shields.io/badge/AI--Assisted-Research-blue)
-![DIO](https://img.shields.io/badge/DIO-Project-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![NotebookLM](docs/badges/badge-31d313c9627d16f6e7bb.svg)
+![Generative AI](docs/badges/badge-b9ea5fc5be2eafbb2532.svg)
+![Knowledge Base](docs/badges/badge-00d3f8d94ad4ebc1c83b.svg)
+![Knowledge Management](docs/badges/badge-e477fd7b1efbf197400a.svg)
+![Markdown](docs/badges/badge-0fbe9a14401003dc078f.svg)
+![Research](docs/badges/badge-ebfb380d733b80086e3c.svg)
+![DIO](docs/badges/badge-60f68485c4596b7a7169.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
