@@ -11,7 +11,7 @@
 ![Markdown](https://img.shields.io/badge/Markdown-Documentation-000000?logo=markdown&logoColor=white)
 ![Research](https://img.shields.io/badge/AI--Assisted-Research-blue)
 ![DIO](https://img.shields.io/badge/DIO-Project-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
